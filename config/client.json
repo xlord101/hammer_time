@@ -1,0 +1,10 @@
+{
+  "server_addr": "localhost:443",
+  "thresholds": {
+    "rtt_threshold_ms": 500,
+    "packet_loss_threshold": 5.0,
+    "jitter_threshold_ms": 100,
+    "switch_cooldown_secs": 10,
+    "recovery_threshold_secs": 30
+  }
+}
